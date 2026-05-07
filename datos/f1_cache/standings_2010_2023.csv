@@ -1,0 +1,327 @@
+temporada,posicion_final,puntos_total,victorias,driverId,piloto,constructorId,equipo
+2010,1.0,256.0,5,vettel,Sebastian Vettel,red_bull,Red Bull
+2010,2.0,252.0,5,alonso,Fernando Alonso,ferrari,Ferrari
+2010,3.0,242.0,4,webber,Mark Webber,red_bull,Red Bull
+2010,4.0,240.0,3,hamilton,Lewis Hamilton,mclaren,McLaren
+2010,5.0,214.0,2,button,Jenson Button,mclaren,McLaren
+2010,6.0,144.0,0,massa,Felipe Massa,ferrari,Ferrari
+2010,7.0,142.0,0,rosberg,Nico Rosberg,mercedes,Mercedes
+2010,8.0,136.0,0,kubica,Robert Kubica,renault,Renault
+2010,9.0,72.0,0,michael_schumacher,Michael Schumacher,mercedes,Mercedes
+2010,10.0,47.0,0,barrichello,Rubens Barrichello,williams,Williams
+2010,11.0,47.0,0,sutil,Adrian Sutil,force_india,Force India
+2010,12.0,32.0,0,kobayashi,Kamui Kobayashi,sauber,Sauber
+2010,13.0,27.0,0,petrov,Vitaly Petrov,renault,Renault
+2010,14.0,22.0,0,hulkenberg,Nico Hülkenberg,williams,Williams
+2010,15.0,21.0,0,liuzzi,Vitantonio Liuzzi,force_india,Force India
+2010,16.0,8.0,0,buemi,Sébastien Buemi,toro_rosso,Toro Rosso
+2010,17.0,6.0,0,rosa,Pedro de la Rosa,sauber,Sauber
+2010,18.0,6.0,0,heidfeld,Nick Heidfeld,sauber,Sauber
+2010,19.0,5.0,0,alguersuari,Jaime Alguersuari,toro_rosso,Toro Rosso
+2010,20.0,0.0,0,kovalainen,Heikki Kovalainen,lotus_racing,Lotus
+2010,21.0,0.0,0,trulli,Jarno Trulli,lotus_racing,Lotus
+2010,22.0,0.0,0,chandhok,Karun Chandhok,hrt,HRT
+2010,23.0,0.0,0,bruno_senna,Bruno Senna,hrt,HRT
+2010,24.0,0.0,0,grassi,Lucas di Grassi,virgin,Virgin
+2010,25.0,0.0,0,glock,Timo Glock,virgin,Virgin
+2010,26.0,0.0,0,yamamoto,Sakon Yamamoto,hrt,HRT
+2010,27.0,0.0,0,klien,Christian Klien,hrt,HRT
+2011,1.0,392.0,11,vettel,Sebastian Vettel,red_bull,Red Bull
+2011,2.0,270.0,3,button,Jenson Button,mclaren,McLaren
+2011,3.0,258.0,1,webber,Mark Webber,red_bull,Red Bull
+2011,4.0,257.0,1,alonso,Fernando Alonso,ferrari,Ferrari
+2011,5.0,227.0,3,hamilton,Lewis Hamilton,mclaren,McLaren
+2011,6.0,118.0,0,massa,Felipe Massa,ferrari,Ferrari
+2011,7.0,89.0,0,rosberg,Nico Rosberg,mercedes,Mercedes
+2011,8.0,76.0,0,michael_schumacher,Michael Schumacher,mercedes,Mercedes
+2011,9.0,42.0,0,sutil,Adrian Sutil,force_india,Force India
+2011,10.0,37.0,0,petrov,Vitaly Petrov,renault,Renault
+2011,11.0,34.0,0,heidfeld,Nick Heidfeld,renault,Renault
+2011,12.0,30.0,0,kobayashi,Kamui Kobayashi,sauber,Sauber
+2011,13.0,27.0,0,resta,Paul di Resta,force_india,Force India
+2011,14.0,26.0,0,alguersuari,Jaime Alguersuari,toro_rosso,Toro Rosso
+2011,15.0,15.0,0,buemi,Sébastien Buemi,toro_rosso,Toro Rosso
+2011,16.0,14.0,0,perez,Sergio Pérez,sauber,Sauber
+2011,17.0,4.0,0,barrichello,Rubens Barrichello,williams,Williams
+2011,18.0,2.0,0,bruno_senna,Bruno Senna,renault,Renault
+2011,19.0,1.0,0,maldonado,Pastor Maldonado,williams,Williams
+2011,20.0,0.0,0,rosa,Pedro de la Rosa,sauber,Sauber
+2011,21.0,0.0,0,trulli,Jarno Trulli,lotus_racing,Lotus
+2011,22.0,0.0,0,kovalainen,Heikki Kovalainen,lotus_racing,Lotus
+2011,23.0,0.0,0,liuzzi,Vitantonio Liuzzi,hrt,HRT
+2011,24.0,0.0,0,ambrosio,Jérôme d'Ambrosio,virgin,Virgin
+2011,25.0,0.0,0,glock,Timo Glock,virgin,Virgin
+2011,26.0,0.0,0,karthikeyan,Narain Karthikeyan,hrt,HRT
+2011,27.0,0.0,0,ricciardo,Daniel Ricciardo,hrt,HRT
+2011,28.0,0.0,0,chandhok,Karun Chandhok,lotus_racing,Lotus
+2012,1.0,281.0,5,vettel,Sebastian Vettel,red_bull,Red Bull
+2012,2.0,278.0,3,alonso,Fernando Alonso,ferrari,Ferrari
+2012,3.0,207.0,1,raikkonen,Kimi Räikkönen,lotus_f1,Lotus F1
+2012,4.0,190.0,4,hamilton,Lewis Hamilton,mclaren,McLaren
+2012,5.0,188.0,3,button,Jenson Button,mclaren,McLaren
+2012,6.0,179.0,2,webber,Mark Webber,red_bull,Red Bull
+2012,7.0,122.0,0,massa,Felipe Massa,ferrari,Ferrari
+2012,8.0,96.0,0,grosjean,Romain Grosjean,lotus_f1,Lotus F1
+2012,9.0,93.0,1,rosberg,Nico Rosberg,mercedes,Mercedes
+2012,10.0,66.0,0,perez,Sergio Pérez,sauber,Sauber
+2012,11.0,63.0,0,hulkenberg,Nico Hülkenberg,force_india,Force India
+2012,12.0,60.0,0,kobayashi,Kamui Kobayashi,sauber,Sauber
+2012,13.0,49.0,0,michael_schumacher,Michael Schumacher,mercedes,Mercedes
+2012,14.0,46.0,0,resta,Paul di Resta,force_india,Force India
+2012,15.0,45.0,1,maldonado,Pastor Maldonado,williams,Williams
+2012,16.0,31.0,0,bruno_senna,Bruno Senna,williams,Williams
+2012,17.0,16.0,0,vergne,Jean-Éric Vergne,toro_rosso,Toro Rosso
+2012,18.0,10.0,0,ricciardo,Daniel Ricciardo,toro_rosso,Toro Rosso
+2012,19.0,0.0,0,petrov,Vitaly Petrov,caterham,Caterham
+2012,20.0,0.0,0,glock,Timo Glock,marussia,Marussia
+2012,21.0,0.0,0,pic,Charles Pic,marussia,Marussia
+2012,22.0,0.0,0,kovalainen,Heikki Kovalainen,caterham,Caterham
+2012,23.0,0.0,0,ambrosio,Jérôme d'Ambrosio,lotus_f1,Lotus F1
+2012,24.0,0.0,0,karthikeyan,Narain Karthikeyan,hrt,HRT
+2012,25.0,0.0,0,rosa,Pedro de la Rosa,hrt,HRT
+2013,1.0,397.0,13,vettel,Sebastian Vettel,red_bull,Red Bull
+2013,2.0,242.0,2,alonso,Fernando Alonso,ferrari,Ferrari
+2013,3.0,199.0,0,webber,Mark Webber,red_bull,Red Bull
+2013,4.0,189.0,1,hamilton,Lewis Hamilton,mercedes,Mercedes
+2013,5.0,183.0,1,raikkonen,Kimi Räikkönen,lotus_f1,Lotus F1
+2013,6.0,171.0,2,rosberg,Nico Rosberg,mercedes,Mercedes
+2013,7.0,132.0,0,grosjean,Romain Grosjean,lotus_f1,Lotus F1
+2013,8.0,112.0,0,massa,Felipe Massa,ferrari,Ferrari
+2013,9.0,73.0,0,button,Jenson Button,mclaren,McLaren
+2013,10.0,51.0,0,hulkenberg,Nico Hülkenberg,sauber,Sauber
+2013,11.0,49.0,0,perez,Sergio Pérez,mclaren,McLaren
+2013,12.0,48.0,0,resta,Paul di Resta,force_india,Force India
+2013,13.0,29.0,0,sutil,Adrian Sutil,force_india,Force India
+2013,14.0,20.0,0,ricciardo,Daniel Ricciardo,toro_rosso,Toro Rosso
+2013,15.0,13.0,0,vergne,Jean-Éric Vergne,toro_rosso,Toro Rosso
+2013,16.0,6.0,0,gutierrez,Esteban Gutiérrez,sauber,Sauber
+2013,17.0,4.0,0,bottas,Valtteri Bottas,williams,Williams
+2013,18.0,1.0,0,maldonado,Pastor Maldonado,williams,Williams
+2013,19.0,0.0,0,jules_bianchi,Jules Bianchi,marussia,Marussia
+2013,20.0,0.0,0,pic,Charles Pic,caterham,Caterham
+2013,21.0,0.0,0,garde,Giedo van der Garde,caterham,Caterham
+2013,22.0,0.0,0,kovalainen,Heikki Kovalainen,lotus_f1,Lotus F1
+2013,23.0,0.0,0,chilton,Max Chilton,marussia,Marussia
+2014,1.0,384.0,11,hamilton,Lewis Hamilton,mercedes,Mercedes
+2014,2.0,317.0,5,rosberg,Nico Rosberg,mercedes,Mercedes
+2014,3.0,238.0,3,ricciardo,Daniel Ricciardo,red_bull,Red Bull
+2014,4.0,186.0,0,bottas,Valtteri Bottas,williams,Williams
+2014,5.0,167.0,0,vettel,Sebastian Vettel,red_bull,Red Bull
+2014,6.0,161.0,0,alonso,Fernando Alonso,ferrari,Ferrari
+2014,7.0,134.0,0,massa,Felipe Massa,williams,Williams
+2014,8.0,126.0,0,button,Jenson Button,mclaren,McLaren
+2014,9.0,96.0,0,hulkenberg,Nico Hülkenberg,force_india,Force India
+2014,10.0,59.0,0,perez,Sergio Pérez,force_india,Force India
+2014,11.0,55.0,0,kevin_magnussen,Kevin Magnussen,mclaren,McLaren
+2014,12.0,55.0,0,raikkonen,Kimi Räikkönen,ferrari,Ferrari
+2014,13.0,22.0,0,vergne,Jean-Éric Vergne,toro_rosso,Toro Rosso
+2014,14.0,8.0,0,grosjean,Romain Grosjean,lotus_f1,Lotus F1
+2014,15.0,8.0,0,kvyat,Daniil Kvyat,toro_rosso,Toro Rosso
+2014,16.0,2.0,0,maldonado,Pastor Maldonado,lotus_f1,Lotus F1
+2014,17.0,2.0,0,jules_bianchi,Jules Bianchi,marussia,Marussia
+2014,18.0,0.0,0,sutil,Adrian Sutil,sauber,Sauber
+2014,19.0,0.0,0,ericsson,Marcus Ericsson,caterham,Caterham
+2014,20.0,0.0,0,gutierrez,Esteban Gutiérrez,sauber,Sauber
+2014,21.0,0.0,0,chilton,Max Chilton,marussia,Marussia
+2014,22.0,0.0,0,kobayashi,Kamui Kobayashi,caterham,Caterham
+2014,23.0,0.0,0,stevens,Will Stevens,caterham,Caterham
+2014,,0.0,0,lotterer,André Lotterer,caterham,Caterham
+2015,1.0,381.0,10,hamilton,Lewis Hamilton,mercedes,Mercedes
+2015,2.0,322.0,6,rosberg,Nico Rosberg,mercedes,Mercedes
+2015,3.0,278.0,3,vettel,Sebastian Vettel,ferrari,Ferrari
+2015,4.0,150.0,0,raikkonen,Kimi Räikkönen,ferrari,Ferrari
+2015,5.0,136.0,0,bottas,Valtteri Bottas,williams,Williams
+2015,6.0,121.0,0,massa,Felipe Massa,williams,Williams
+2015,7.0,95.0,0,kvyat,Daniil Kvyat,red_bull,Red Bull
+2015,8.0,92.0,0,ricciardo,Daniel Ricciardo,red_bull,Red Bull
+2015,9.0,78.0,0,perez,Sergio Pérez,force_india,Force India
+2015,10.0,58.0,0,hulkenberg,Nico Hülkenberg,force_india,Force India
+2015,11.0,51.0,0,grosjean,Romain Grosjean,lotus_f1,Lotus F1
+2015,12.0,49.0,0,max_verstappen,Max Verstappen,toro_rosso,Toro Rosso
+2015,13.0,27.0,0,nasr,Felipe Nasr,sauber,Sauber
+2015,14.0,27.0,0,maldonado,Pastor Maldonado,lotus_f1,Lotus F1
+2015,15.0,18.0,0,sainz,Carlos Sainz,toro_rosso,Toro Rosso
+2015,16.0,16.0,0,button,Jenson Button,mclaren,McLaren
+2015,17.0,11.0,0,alonso,Fernando Alonso,mclaren,McLaren
+2015,18.0,9.0,0,ericsson,Marcus Ericsson,sauber,Sauber
+2015,19.0,0.0,0,merhi,Roberto Merhi,manor,Manor Marussia
+2015,20.0,0.0,0,rossi,Alexander Rossi,manor,Manor Marussia
+2015,21.0,0.0,0,stevens,Will Stevens,manor,Manor Marussia
+2015,,0.0,0,kevin_magnussen,Kevin Magnussen,mclaren,McLaren
+2016,1.0,385.0,9,rosberg,Nico Rosberg,mercedes,Mercedes
+2016,2.0,380.0,10,hamilton,Lewis Hamilton,mercedes,Mercedes
+2016,3.0,256.0,1,ricciardo,Daniel Ricciardo,red_bull,Red Bull
+2016,4.0,212.0,0,vettel,Sebastian Vettel,ferrari,Ferrari
+2016,5.0,204.0,1,max_verstappen,Max Verstappen,toro_rosso,Toro Rosso
+2016,6.0,186.0,0,raikkonen,Kimi Räikkönen,ferrari,Ferrari
+2016,7.0,101.0,0,perez,Sergio Pérez,force_india,Force India
+2016,8.0,85.0,0,bottas,Valtteri Bottas,williams,Williams
+2016,9.0,72.0,0,hulkenberg,Nico Hülkenberg,force_india,Force India
+2016,10.0,54.0,0,alonso,Fernando Alonso,mclaren,McLaren
+2016,11.0,53.0,0,massa,Felipe Massa,williams,Williams
+2016,12.0,46.0,0,sainz,Carlos Sainz,toro_rosso,Toro Rosso
+2016,13.0,29.0,0,grosjean,Romain Grosjean,haas,Haas F1 Team
+2016,14.0,25.0,0,kvyat,Daniil Kvyat,red_bull,Red Bull
+2016,15.0,21.0,0,button,Jenson Button,mclaren,McLaren
+2016,16.0,7.0,0,kevin_magnussen,Kevin Magnussen,renault,Renault
+2016,17.0,2.0,0,nasr,Felipe Nasr,sauber,Sauber
+2016,18.0,1.0,0,jolyon_palmer,Jolyon Palmer,renault,Renault
+2016,19.0,1.0,0,wehrlein,Pascal Wehrlein,manor,Manor Marussia
+2016,20.0,1.0,0,vandoorne,Stoffel Vandoorne,mclaren,McLaren
+2016,21.0,0.0,0,gutierrez,Esteban Gutiérrez,haas,Haas F1 Team
+2016,22.0,0.0,0,ericsson,Marcus Ericsson,sauber,Sauber
+2016,23.0,0.0,0,ocon,Esteban Ocon,manor,Manor Marussia
+2016,24.0,0.0,0,haryanto,Rio Haryanto,manor,Manor Marussia
+2017,1.0,363.0,9,hamilton,Lewis Hamilton,mercedes,Mercedes
+2017,2.0,317.0,5,vettel,Sebastian Vettel,ferrari,Ferrari
+2017,3.0,305.0,3,bottas,Valtteri Bottas,mercedes,Mercedes
+2017,4.0,205.0,0,raikkonen,Kimi Räikkönen,ferrari,Ferrari
+2017,5.0,200.0,1,ricciardo,Daniel Ricciardo,red_bull,Red Bull
+2017,6.0,168.0,2,max_verstappen,Max Verstappen,red_bull,Red Bull
+2017,7.0,100.0,0,perez,Sergio Pérez,force_india,Force India
+2017,8.0,87.0,0,ocon,Esteban Ocon,force_india,Force India
+2017,9.0,54.0,0,sainz,Carlos Sainz,toro_rosso,Toro Rosso
+2017,10.0,43.0,0,hulkenberg,Nico Hülkenberg,renault,Renault
+2017,11.0,43.0,0,massa,Felipe Massa,williams,Williams
+2017,12.0,40.0,0,stroll,Lance Stroll,williams,Williams
+2017,13.0,28.0,0,grosjean,Romain Grosjean,haas,Haas F1 Team
+2017,14.0,19.0,0,kevin_magnussen,Kevin Magnussen,haas,Haas F1 Team
+2017,15.0,17.0,0,alonso,Fernando Alonso,mclaren,McLaren
+2017,16.0,13.0,0,vandoorne,Stoffel Vandoorne,mclaren,McLaren
+2017,17.0,8.0,0,jolyon_palmer,Jolyon Palmer,renault,Renault
+2017,18.0,5.0,0,wehrlein,Pascal Wehrlein,sauber,Sauber
+2017,19.0,5.0,0,kvyat,Daniil Kvyat,toro_rosso,Toro Rosso
+2017,20.0,0.0,0,ericsson,Marcus Ericsson,sauber,Sauber
+2017,21.0,0.0,0,gasly,Pierre Gasly,toro_rosso,Toro Rosso
+2017,22.0,0.0,0,giovinazzi,Antonio Giovinazzi,sauber,Sauber
+2017,23.0,0.0,0,brendon_hartley,Brendon Hartley,toro_rosso,Toro Rosso
+2017,,0.0,0,button,Jenson Button,mclaren,McLaren
+2017,,0.0,0,resta,Paul di Resta,williams,Williams
+2018,1.0,408.0,11,hamilton,Lewis Hamilton,mercedes,Mercedes
+2018,2.0,320.0,5,vettel,Sebastian Vettel,ferrari,Ferrari
+2018,3.0,251.0,1,raikkonen,Kimi Räikkönen,ferrari,Ferrari
+2018,4.0,249.0,2,max_verstappen,Max Verstappen,red_bull,Red Bull
+2018,5.0,247.0,0,bottas,Valtteri Bottas,mercedes,Mercedes
+2018,6.0,170.0,2,ricciardo,Daniel Ricciardo,red_bull,Red Bull
+2018,7.0,69.0,0,hulkenberg,Nico Hülkenberg,renault,Renault
+2018,8.0,62.0,0,perez,Sergio Pérez,force_india,Force India
+2018,9.0,56.0,0,kevin_magnussen,Kevin Magnussen,haas,Haas F1 Team
+2018,10.0,53.0,0,sainz,Carlos Sainz,renault,Renault
+2018,11.0,50.0,0,alonso,Fernando Alonso,mclaren,McLaren
+2018,12.0,49.0,0,ocon,Esteban Ocon,force_india,Force India
+2018,13.0,39.0,0,leclerc,Charles Leclerc,sauber,Sauber
+2018,14.0,37.0,0,grosjean,Romain Grosjean,haas,Haas F1 Team
+2018,15.0,29.0,0,gasly,Pierre Gasly,toro_rosso,Toro Rosso
+2018,16.0,12.0,0,vandoorne,Stoffel Vandoorne,mclaren,McLaren
+2018,17.0,9.0,0,ericsson,Marcus Ericsson,sauber,Sauber
+2018,18.0,6.0,0,stroll,Lance Stroll,williams,Williams
+2018,19.0,4.0,0,brendon_hartley,Brendon Hartley,toro_rosso,Toro Rosso
+2018,20.0,1.0,0,sirotkin,Sergey Sirotkin,williams,Williams
+2019,1.0,413.0,11,hamilton,Lewis Hamilton,mercedes,Mercedes
+2019,2.0,326.0,4,bottas,Valtteri Bottas,mercedes,Mercedes
+2019,3.0,278.0,3,max_verstappen,Max Verstappen,red_bull,Red Bull
+2019,4.0,264.0,2,leclerc,Charles Leclerc,ferrari,Ferrari
+2019,5.0,240.0,1,vettel,Sebastian Vettel,ferrari,Ferrari
+2019,6.0,96.0,0,sainz,Carlos Sainz,mclaren,McLaren
+2019,7.0,95.0,0,gasly,Pierre Gasly,red_bull,Red Bull
+2019,8.0,92.0,0,albon,Alexander Albon,toro_rosso,Toro Rosso
+2019,9.0,54.0,0,ricciardo,Daniel Ricciardo,renault,Renault
+2019,10.0,52.0,0,perez,Sergio Pérez,racing_point,Racing Point
+2019,11.0,49.0,0,norris,Lando Norris,mclaren,McLaren
+2019,12.0,43.0,0,raikkonen,Kimi Räikkönen,alfa,Alfa Romeo
+2019,13.0,37.0,0,kvyat,Daniil Kvyat,toro_rosso,Toro Rosso
+2019,14.0,37.0,0,hulkenberg,Nico Hülkenberg,renault,Renault
+2019,15.0,21.0,0,stroll,Lance Stroll,racing_point,Racing Point
+2019,16.0,20.0,0,kevin_magnussen,Kevin Magnussen,haas,Haas F1 Team
+2019,17.0,14.0,0,giovinazzi,Antonio Giovinazzi,alfa,Alfa Romeo
+2019,18.0,8.0,0,grosjean,Romain Grosjean,haas,Haas F1 Team
+2019,19.0,1.0,0,kubica,Robert Kubica,williams,Williams
+2019,20.0,0.0,0,russell,George Russell,williams,Williams
+2020,1.0,347.0,11,hamilton,Lewis Hamilton,mercedes,Mercedes
+2020,2.0,223.0,2,bottas,Valtteri Bottas,mercedes,Mercedes
+2020,3.0,214.0,2,max_verstappen,Max Verstappen,red_bull,Red Bull
+2020,4.0,125.0,1,perez,Sergio Pérez,racing_point,Racing Point
+2020,5.0,119.0,0,ricciardo,Daniel Ricciardo,renault,Renault
+2020,6.0,105.0,0,sainz,Carlos Sainz,mclaren,McLaren
+2020,7.0,105.0,0,albon,Alexander Albon,red_bull,Red Bull
+2020,8.0,98.0,0,leclerc,Charles Leclerc,ferrari,Ferrari
+2020,9.0,97.0,0,norris,Lando Norris,mclaren,McLaren
+2020,10.0,75.0,1,gasly,Pierre Gasly,alphatauri,AlphaTauri
+2020,11.0,75.0,0,stroll,Lance Stroll,racing_point,Racing Point
+2020,12.0,62.0,0,ocon,Esteban Ocon,renault,Renault
+2020,13.0,33.0,0,vettel,Sebastian Vettel,ferrari,Ferrari
+2020,14.0,32.0,0,kvyat,Daniil Kvyat,alphatauri,AlphaTauri
+2020,15.0,10.0,0,hulkenberg,Nico Hülkenberg,racing_point,Racing Point
+2020,16.0,4.0,0,raikkonen,Kimi Räikkönen,alfa,Alfa Romeo
+2020,17.0,4.0,0,giovinazzi,Antonio Giovinazzi,alfa,Alfa Romeo
+2020,18.0,3.0,0,russell,George Russell,williams,Williams
+2020,19.0,2.0,0,grosjean,Romain Grosjean,haas,Haas F1 Team
+2020,20.0,1.0,0,kevin_magnussen,Kevin Magnussen,haas,Haas F1 Team
+2020,21.0,0.0,0,latifi,Nicholas Latifi,williams,Williams
+2020,22.0,0.0,0,aitken,Jack Aitken,williams,Williams
+2020,23.0,0.0,0,pietro_fittipaldi,Pietro Fittipaldi,haas,Haas F1 Team
+2021,1.0,395.5,10,max_verstappen,Max Verstappen,red_bull,Red Bull
+2021,2.0,387.5,8,hamilton,Lewis Hamilton,mercedes,Mercedes
+2021,3.0,226.0,1,bottas,Valtteri Bottas,mercedes,Mercedes
+2021,4.0,190.0,1,perez,Sergio Pérez,red_bull,Red Bull
+2021,5.0,164.5,0,sainz,Carlos Sainz,ferrari,Ferrari
+2021,6.0,160.0,0,norris,Lando Norris,mclaren,McLaren
+2021,7.0,159.0,0,leclerc,Charles Leclerc,ferrari,Ferrari
+2021,8.0,115.0,1,ricciardo,Daniel Ricciardo,mclaren,McLaren
+2021,9.0,110.0,0,gasly,Pierre Gasly,alphatauri,AlphaTauri
+2021,10.0,81.0,0,alonso,Fernando Alonso,alpine,Alpine F1 Team
+2021,11.0,74.0,1,ocon,Esteban Ocon,alpine,Alpine F1 Team
+2021,12.0,43.0,0,vettel,Sebastian Vettel,aston_martin,Aston Martin
+2021,13.0,34.0,0,stroll,Lance Stroll,aston_martin,Aston Martin
+2021,14.0,32.0,0,tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri
+2021,15.0,16.0,0,russell,George Russell,williams,Williams
+2021,16.0,10.0,0,raikkonen,Kimi Räikkönen,alfa,Alfa Romeo
+2021,17.0,7.0,0,latifi,Nicholas Latifi,williams,Williams
+2021,18.0,3.0,0,giovinazzi,Antonio Giovinazzi,alfa,Alfa Romeo
+2021,19.0,0.0,0,mick_schumacher,Mick Schumacher,haas,Haas F1 Team
+2021,20.0,0.0,0,kubica,Robert Kubica,alfa,Alfa Romeo
+2021,21.0,0.0,0,mazepin,Nikita Mazepin,haas,Haas F1 Team
+2022,1.0,454.0,15,max_verstappen,Max Verstappen,red_bull,Red Bull
+2022,2.0,308.0,3,leclerc,Charles Leclerc,ferrari,Ferrari
+2022,3.0,305.0,2,perez,Sergio Pérez,red_bull,Red Bull
+2022,4.0,275.0,1,russell,George Russell,mercedes,Mercedes
+2022,5.0,246.0,1,sainz,Carlos Sainz,ferrari,Ferrari
+2022,6.0,240.0,0,hamilton,Lewis Hamilton,mercedes,Mercedes
+2022,7.0,122.0,0,norris,Lando Norris,mclaren,McLaren
+2022,8.0,92.0,0,ocon,Esteban Ocon,alpine,Alpine F1 Team
+2022,9.0,81.0,0,alonso,Fernando Alonso,alpine,Alpine F1 Team
+2022,10.0,49.0,0,bottas,Valtteri Bottas,alfa,Alfa Romeo
+2022,11.0,37.0,0,ricciardo,Daniel Ricciardo,mclaren,McLaren
+2022,12.0,37.0,0,vettel,Sebastian Vettel,aston_martin,Aston Martin
+2022,13.0,25.0,0,kevin_magnussen,Kevin Magnussen,haas,Haas F1 Team
+2022,14.0,23.0,0,gasly,Pierre Gasly,alphatauri,AlphaTauri
+2022,15.0,18.0,0,stroll,Lance Stroll,aston_martin,Aston Martin
+2022,16.0,12.0,0,mick_schumacher,Mick Schumacher,haas,Haas F1 Team
+2022,17.0,12.0,0,tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri
+2022,18.0,6.0,0,zhou,Guanyu Zhou,alfa,Alfa Romeo
+2022,19.0,4.0,0,albon,Alexander Albon,williams,Williams
+2022,20.0,2.0,0,latifi,Nicholas Latifi,williams,Williams
+2022,21.0,2.0,0,de_vries,Nyck de Vries,williams,Williams
+2022,22.0,0.0,0,hulkenberg,Nico Hülkenberg,aston_martin,Aston Martin
+2023,1.0,575.0,19,max_verstappen,Max Verstappen,red_bull,Red Bull
+2023,2.0,285.0,2,perez,Sergio Pérez,red_bull,Red Bull
+2023,3.0,234.0,0,hamilton,Lewis Hamilton,mercedes,Mercedes
+2023,4.0,206.0,0,alonso,Fernando Alonso,aston_martin,Aston Martin
+2023,5.0,206.0,0,leclerc,Charles Leclerc,ferrari,Ferrari
+2023,6.0,205.0,0,norris,Lando Norris,mclaren,McLaren
+2023,7.0,200.0,1,sainz,Carlos Sainz,ferrari,Ferrari
+2023,8.0,175.0,0,russell,George Russell,mercedes,Mercedes
+2023,9.0,97.0,0,piastri,Oscar Piastri,mclaren,McLaren
+2023,10.0,74.0,0,stroll,Lance Stroll,aston_martin,Aston Martin
+2023,11.0,62.0,0,gasly,Pierre Gasly,alpine,Alpine F1 Team
+2023,12.0,58.0,0,ocon,Esteban Ocon,alpine,Alpine F1 Team
+2023,13.0,27.0,0,albon,Alexander Albon,williams,Williams
+2023,14.0,17.0,0,tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri
+2023,15.0,10.0,0,bottas,Valtteri Bottas,alfa,Alfa Romeo
+2023,16.0,9.0,0,hulkenberg,Nico Hülkenberg,haas,Haas F1 Team
+2023,17.0,6.0,0,ricciardo,Daniel Ricciardo,alphatauri,AlphaTauri
+2023,18.0,6.0,0,zhou,Guanyu Zhou,alfa,Alfa Romeo
+2023,19.0,3.0,0,kevin_magnussen,Kevin Magnussen,haas,Haas F1 Team
+2023,20.0,2.0,0,lawson,Liam Lawson,alphatauri,AlphaTauri
+2023,21.0,1.0,0,sargeant,Logan Sargeant,williams,Williams
+2023,22.0,0.0,0,de_vries,Nyck de Vries,alphatauri,AlphaTauri
